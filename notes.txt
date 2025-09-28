@@ -1,0 +1,3 @@
+concatenation = combination of a noun and its adjectives/adverbs ex: "book/green/bright" is a concatenation
+Tag meanings at https://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html
+Other helpful resource for how words are classified by https://www.cis.upenn.edu/~bies/manuals/tagguide.pdf
